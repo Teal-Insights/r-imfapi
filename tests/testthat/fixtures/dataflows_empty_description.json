@@ -1,0 +1,24 @@
+{
+  "data": {
+    "dataflows": [
+      {
+        "id": "FM",
+        "name": "Fiscal Monitor",
+        "description": [],
+        "version": "1.0.0",
+        "agencyID": "IMF.FAD",
+        "structure": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=IMF.FAD:DSD_FM(8.0.0)",
+        "annotations": [{"id": "lastUpdatedAt", "value": "2026-12-01T00:00:00Z"}]
+      },
+      {
+        "id": "EXAMPLE",
+        "name": "Example dataflow",
+        "description": "Example description",
+        "version": "1.0.0",
+        "agencyID": "IMF",
+        "structure": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=IMF:DSD_EXAMPLE(1.0.0)",
+        "annotations": [{"id": "lastUpdatedAt", "value": "2026-12-01T00:00:00Z"}]
+      }
+    ]
+  }
+}

@@ -197,3 +197,22 @@ test_that("imf_get_dataflows tolerates dataflows with missing fields", {
     c("2025-01-01T00:00:00Z", NA_character_, NA_character_)
   )
 })
+
+test_that("the dataflow parser retains rows with an empty description", {
+  body <- jsonlite::read_json(testthat::test_path(
+    "fixtures", "dataflows_empty_description.json"
+  ))
+  testthat::local_mocked_bindings(
+    perform_request = function(...) body,
+    .package = "imfapi"
+  )
+
+  out <- get_dataflows_components()
+
+  expect_identical(out$id, c("FM", "EXAMPLE"))
+  expect_identical(out$description, c(NA_character_, "Example description"))
+  expect_identical(out$structure, c(
+    "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=IMF.FAD:DSD_FM(8.0.0)",
+    "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=IMF:DSD_EXAMPLE(1.0.0)"
+  ))
+})
