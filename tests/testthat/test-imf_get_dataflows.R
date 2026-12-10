@@ -212,7 +212,13 @@ test_that("the dataflow parser retains rows with an empty description", {
   expect_identical(out$id, c("FM", "EXAMPLE"))
   expect_identical(out$description, c(NA_character_, "Example description"))
   expect_identical(out$structure, c(
-    "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=IMF.FAD:DSD_FM(8.0.0)",
-    "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=IMF:DSD_EXAMPLE(1.0.0)"
+    paste0(
+      "urn:sdmx:org.sdmx.infomodel.datastructure.",
+      "DataStructure=IMF.FAD:DSD_FM(8.0.0)"
+    ),
+    paste0(
+      "urn:sdmx:org.sdmx.infomodel.datastructure.",
+      "DataStructure=IMF:DSD_EXAMPLE(1.0.0)"
+    )
   ))
 })
