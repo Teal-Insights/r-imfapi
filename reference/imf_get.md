@@ -86,6 +86,19 @@ if (curl::has_internet()) {
     dimensions = list(COUNTRY = c("USA", "CAN"))
   )
 }
-#> # A tibble: 0 × 0
+#> # A tibble: 672 × 5
+#>    COUNTRY INDICATOR         FREQUENCY TIME_PERIOD OBS_VALUE
+#>    <chr>   <chr>             <chr>     <chr>           <dbl>
+#>  1 CAN     CAB_S13_POPGDP_PT A         1979           -0.162
+#>  2 CAN     CAB_S13_POPGDP_PT A         1980           -0.169
+#>  3 CAN     CAB_S13_POPGDP_PT A         1981           -3.46 
+#>  4 CAN     CAB_S13_POPGDP_PT A         1982           -5.29 
+#>  5 CAN     CAB_S13_POPGDP_PT A         1983           -6.37 
+#>  6 CAN     CAB_S13_POPGDP_PT A         1984           -7.56 
+#>  7 CAN     CAB_S13_POPGDP_PT A         1985           -9.00 
+#>  8 CAN     CAB_S13_POPGDP_PT A         1986           -7.08 
+#>  9 CAN     CAB_S13_POPGDP_PT A         1987           -6.01 
+#> 10 CAN     CAB_S13_POPGDP_PT A         1988           -5.60 
+#> # ℹ 662 more rows
 # }
 ```
